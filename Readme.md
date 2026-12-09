@@ -20,6 +20,12 @@ fork them, run the labs on your own devices, and build on them.
 
 ---
 
+## Study guide
+
+Start with [iOS malware research: safe, comprehensive overview](research/ios-malware-research.md) for a defensive introduction to iOS threats, platform protections, safe analysis methods, lab setup, detection, and incident response.
+
+---
+
 ## The toolkit (7 tools)
 
 | # | Tool | Platform | What it does | Repo |
@@ -58,8 +64,7 @@ Full command-level walkthroughs live in [`workflows/`](workflows/).
 
 - **Set up a lab device.** Old iPhone + cheap Android. Wipe them. You own them.
 - **Reproduce, don't memorize.** Run each tool, break it, read the errors.
-- **Read the parsers.** ALEAPP/iLEAPP modules are short and teach you the on-device
-  artifact format directly.
+- **Read the parsers.** ALEAPP/iLEAPP modules are short and teach you *how* on-device artifacts are represented.
 - **Document IOCs.** MVT output is a great starting point for a personal IOC notes file.
 
 ---
